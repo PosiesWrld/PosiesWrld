@@ -43,10 +43,10 @@ learning:     Azure, Linux, Python, PowerShell
 | Area | Tools and technologies |
 | :--- | :--- |
 | **Cloud & identity** | ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Entra ID](https://img.shields.io/badge/Entra_ID-2563EB?style=flat-square) · Storage · VMs · Hybrid identity |
-| **Systems** | ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white) · AD DS · Group Policy · SCCM · SSH |
+| **Systems** | ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white) ![RHEL](https://img.shields.io/badge/RHEL-EE0000?style=flat-square&logo=redhat&logoColor=white) · AD DS · Group Policy · SCCM · SSH |
 | **Automation** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) · REST APIs · Webhooks |
 | **Networking & security** | TCP/IP · DNS · VNets · NSGs · NAT · RBAC · MFA · Least privilege |
-| **Developing next** | RHEL · Backend engineering · Infrastructure as Code · Containers · Monitoring · CI/CD |
+| **Developing next** | Backend engineering · Infrastructure as Code · Containers · Monitoring · CI/CD |
 
 ## Certifications
 
