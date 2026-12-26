@@ -24,7 +24,7 @@ learning:     Azure, Linux, Python, PowerShell
 <table>
   <tr>
     <td width="50%"><strong><a href="https://github.com/PosiesWrld/enterprise-infrastructure-lab">Enterprise Hybrid Cloud &amp; Infrastructure Lab</a></strong><br>Windows Server, Active Directory, Entra Cloud Sync, segmented Azure networking and Linux compute with documented troubleshooting.<br><em>Active · Public repository</em></td>
-    <td width="50%"><strong><a href="https://github.com/PosiesWrld/Roosevelt-Gatewood/blob/main/projects/reservix.md">Reservix</a></strong><br>Missed-call recovery and customer follow-up automation using Twilio, Make.com, REST APIs and webhooks.<br><em>Pilot validated · Case study</em></td>
+    <td width="50%"><strong><a href="https://github.com/PosiesWrld/Roosevelt-Gatewood/blob/main/projects/reservix.md">Reservix</a></strong><br>Event-driven customer automation using Make.com, Google Sheets, Twilio and webhooks. Includes a labeled architecture and fictional-data workflow demo.<br><em>Pilot validated · Case study &amp; demo</em></td>
   </tr>
   <tr>
     <td width="50%"><strong>Pagence</strong><br>Document-intelligence product that converts tabular data from PDFs and images into Excel workbooks.<br><em>In development · Private source</em></td>
